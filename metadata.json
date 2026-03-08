@@ -1,0 +1,5 @@
+{
+  "description": "A sophisticated talking clock that speaks in Moroccan Darija using Gemini TTS.",
+  "requestFramePermissions": [],
+  "name": "App"
+}
